@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mbari Mbayo School | Learning for Tomorrow</title>
+<meta name="description" content="Discover the Mbari Mbayo School website concept. Explore learning, admissions and school information.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:#102b46;
+  --blue:#1769aa;
+  --gold:#e9ad42;
+  --cream:#f8f7f2;
+  --ink:#182a3a;
+  --muted:#6d7b88;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {font-family:'DM Sans',sans-serif;color:var(--ink);background:white}
+a {text-decoration:none;color:inherit}
+button,input,textarea {font:inherit}
+.container {width:min(1160px,90%);margin:auto}
+.topbar {background:var(--navy);color:white;padding:10px 0;font-size:12px}
+.topinner {display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+header {background:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #edf0f2}
+.nav {height:84px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand {display:flex;align-items:center;gap:12px}
+.logo {width:47px;height:47px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-weight:bold;font-size:22px;border-radius:9px}
+.brand strong {display:block;color:var(--navy);font-size:16px}
+.brand small {color:var(--muted);font-size:10px;letter-spacing:1.5px}
+.navlinks {display:flex;align-items:center;gap:27px;font-size:13px;font-weight:600}
+.navlinks a:hover {color:var(--blue)}
+.navbtn,.primary {background:var(--blue);color:white;padding:14px 20px;border-radius:5px;font-size:13px;font-weight:700;border:0;cursor:pointer}
+.menu {display:none;background:none;border:0;font-size:26px;color:var(--navy);cursor:pointer}
+.hero {min-height:590px;background:linear-gradient(90deg,rgba(9,32,54,.94),rgba(9,32,54,.70),rgba(9,32,54,.18)),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white}
+.hero-content {max-width:660px;padding:90px 0}
+.eyebrow {color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:800;text-transform:uppercase}
+.hero h1 {font-family:'Playfair Display',serif;font-size:clamp(43px,6vw,72px);line-height:1.12;margin:23px 0}
+.hero p {font-size:16px;line-height:1.9;color:#e1eaf0;max-width:540px}
+.hero-actions {display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.secondary {padding:14px 20px;border:1px solid #ffffff88;border-radius:5px;font-size:13px;font-weight:700}
+.stats {background:var(--cream);padding:27px 0}
+.statgrid {display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stat strong {display:block;color:var(--navy);font-size:16px;margin-bottom:5px}
+.stat span {font-size:12px;color:var(--muted)}
+section {padding:90px 0}
+.section-heading {text-align:center;max-width:650px;margin:0 auto 48px}
+.section-heading .eyebrow {color:var(--blue)}
+.section-heading h2 {font-family:'Playfair Display',serif;color:var(--navy);font-size:clamp(31px,4vw,44px);margin:13px 0}
+.section-heading p {color:var(--muted);font-size:14px;line-height:1.8}
+.aboutgrid {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px}
+.aboutimage {height:430px;border-radius:8px;background:url('https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1000&q=85') center/cover}
+.aboutcopy h2 {font:700 39px 'Playfair Display',serif;color:var(--navy);margin:15px 0}
+.aboutcopy p {color:var(--muted);line-height:1.9;font-size:14px;margin-bottom:20px}
+.textlink {color:var(--blue);font-size:13px;font-weight:800}
+.programs {background:var(--cream)}
+.cards {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card {background:white;border-radius:8px;overflow:hidden;border:1px solid #eaeef0}
+.card img {width:100%;height:210px;object-fit:cover}
+.cardbody {padding:25px}
+.cardbody h3 {color:var(--navy);font:700 22px 'Playfair Display',serif;margin-bottom:12px}
+.cardbody p {color:var(--muted);font-size:13px;line-height:1.8}
+.admission {background:var(--navy);color:white}
+.admissiongrid {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}
+.admission h2 {font:700 42px 'Playfair Display',serif;margin:15px 0}
+.admission p {color:#cbd8e2;font-size:14px;line-height:1.9}
+.admission .primary {display:inline-block;background:var(--gold);color:var(--navy);margin-top:25px}
+.admissionimage {height:350px;border-radius:8px;background:url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85') center/cover}
+.gallerygrid {display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallerygrid img {width:100%;height:220px;object-fit:cover;border-radius:6px}
+.contact {background:var(--cream)}
+.contactgrid {display:grid;grid-template-columns:1fr 1fr;gap:45px}
+.contactinfo h2 {font:700 38px 'Playfair Display',serif;color:var(--navy);margin-bottom:18px}
+.contactinfo p {font-size:14px;color:var(--muted);line-height:1.9;margin-bottom:20px}
+.contactform {background:white;padding:30px;border-radius:8px;border:1px solid #e9edf0}
+.contactform label {display:block;font-size:12px;font-weight:700;margin-bottom:7px}
+.contactform input,.contactform textarea {width:100%;padding:13px;border:1px solid #dce3e8;border-radius:4px;margin-bottom:18px;outline:none}
+.contactform textarea {height:110px;resize:vertical}
+.contactform input:focus,.contactform textarea:focus {border-color:var(--blue)}
+footer {background:#0b2034;color:white;padding:55px 0 20px}
+.footergrid {display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}
+footer h3 {font-family:'Playfair Display',serif;margin-bottom:17px}
+footer p,footer a {font-size:12px;color:#bdcbd6;line-height:2}
+.copyright {border-top:1px solid #ffffff20;margin-top:35px;padding-top:20px;color:#94a8b8;font-size:11px}
+@media(max-width:800px) {
+ .navlinks {display:none;position:absolute;top:84px;left:0;right:0;background:white;padding:25px 5%;flex-direction:column;align-items:flex-start;border-top:1px solid #eee}
+ .navlinks.open {display:flex}
+ .menu {display:block}
+ .navbtn {display:none}
+ .aboutgrid,.admissiongrid,.contactgrid {grid-template-columns:1fr;gap:30px}
+ .cards {grid-template-columns:1fr 1fr}
+ .footergrid {grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px) {
+ .hero {min-height:530px}
+ .hero-content {padding:65px 0}
+ .statgrid {grid-template-columns:1fr}
+ .cards,.gallerygrid {grid-template-columns:1fr}
+ .gallerygrid img {height:240px}
+ section {padding:65px 0}
+ .footergrid {grid-template-columns:1fr}
+ .aboutimage {height:300px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+ <div class="container topinner">
+  <span>Jibowu, Lagos, Nigeria</span>
+  <span>School website demonstration concept</span>
+ </div>
+</div>
+
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home">
+   <div class="logo">M</div>
+   <div><strong>MBARI MBAYO</strong><small>SCHOOL CONCEPT</small></div>
+  </a>
+  <nav class="navlinks" id="navlinks">
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#academics">Academics</a>
+   <a href="#admissions">Admissions</a>
+   <a href="#gallery">Gallery</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="navbtn">Enquire Now ↗</a>
+  <button class="menu" id="menu" aria-label="Open navigation">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">A school website concept</div>
+   <h1>Building Bright Minds. Inspiring Great Futures.</h1>
+   <p>A welcoming digital home for learning, discovery and opportunity. Explore our school website concept and discover an inspiring educational experience.</p>
+   <div class="hero-actions">
+    <a href="#about" class="primary">Discover Our School ↗</a>
+    <a href="#contact" class="secondary">Make An Enquiry</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="stats">
+ <div class="container statgrid">
+  <div class="stat"><strong>Learning</strong><span>Encouraging curiosity and discovery</span></div>
+  <div class="stat"><strong>Community</strong><span>Growing together through education</span></div>
+  <div class="stat"><strong>Opportunity</strong><span>Preparing for tomorrow</span></div>
+ </div>
+</div>
+
+<section id="about">
+ <div class="container aboutgrid">
+  <div class="aboutimage"></div>
+  <div class="aboutcopy">
+   <div class="eyebrow">Welcome to our school</div>
+   <h2>Every Great Journey Begins With Learning.</h2>
+   <p>Education is about more than lessons. It is about helping young people discover their abilities, develop confidence and prepare for the opportunities ahead.</p>
+   <p>This demonstration presents a modern way for Mbari Mbayo School to introduce its community, learning programmes and admissions information online.</p>
+   <a class="textlink" href="#academics">Explore the website ↓</a>
+  </div>
+ </div>
+</section>
+
+<section class="programs" id="academics">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Learning opportunities</div>
+   <h2>Discover The World Of Learning</h2>
+   <p>A proposed academic section that can be updated with the school's confirmed classes and programmes.</p>
+  </div>
+  <div class="cards">
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Students learning in a classroom">
+    <div class="cardbody"><h3>Early Learning</h3><p>A welcoming beginning that encourages curiosity, creativity and a love of learning.</p></div>
+   </article>
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="Students studying together">
+    <div class="cardbody"><h3>Primary Education</h3><p>Building strong foundations through engaging learning and discovery.</p></div>
+   </article>
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=80" alt="Students working together">
+    <div class="cardbody"><h3>Secondary Education</h3><p>Developing knowledge, confidence and skills for future opportunities.</p></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="admissions" class="admission">
+ <div class="container admissiongrid">
+  <div>
+   <div class="eyebrow">Admissions information</div>
+   <h2>Your Child's Next Chapter Starts Here.</h2>
+   <p>Interested in learning more about joining the school community? Contact the school to request verified admission requirements, available classes, fees and application dates.</p>
+   <a href="#contact" class="primary">Request Admission Information ↗</a>
+  </div>
+  <div class="admissionimage"></div>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">School life</div>
+   <h2>A Glimpse Into Learning</h2>
+   <p>Sample educational photography. Official school photographs can replace these images after approval.</p>
+  </div>
+  <div class="gallerygrid">
+   <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Classroom">
+   <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=80" alt="Learning">
+   <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="Students studying">
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Get in touch</div>
+   <h2>Let's Start A Conversation</h2>
+   <p>Use this demonstration enquiry form to preview how parents could contact the school.</p>
+  </div>
+  <div class="contactgrid">
+   <div class="contactinfo">
+    <h2>We Would Love To Hear From You.</h2>
+    <p>For verified school enquiries, please confirm the school's official contact details before publishing this concept.</p>
+    <p><strong>Location</strong><br>Jibowu, Lagos, Nigeria</p>
+    <p><strong>Email</strong><br>To be confirmed by the school</p>
+    <p><strong>Telephone</strong><br>To be confirmed by the school</p>
+   </div>
+   <form class="contactform" id="contactform">
+    <label for="name">Your Name</label>
+    <input id="name" required placeholder="Enter your full name">
+    <label for="email">Email Address</label>
+    <input id="email" type="email" required placeholder="Enter your email">
+    <label for="message">Your Message</label>
+    <textarea id="message" required placeholder="How can we help you?"></textarea>
+    <button class="primary" type="submit">Submit Enquiry ↗</button>
+    <p id="formmessage" role="status" style="margin-top:15px;font-size:12px;color:#1769aa"></p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footergrid">
+   <div>
+    <h3>MBARI MBAYO SCHOOL</h3>
+    <p>A proposed digital experience designed to showcase a welcoming educational community.</p>
+   </div>
+   <div><h3>Explore</h3><p><a href="#about">About</a><br><a href="#academics">Academics</a><br><a href="#admissions">Admissions</a></p></div>
+   <div><h3>Connect</h3><p><a href="#gallery">Gallery</a><br><a href="#contact">Contact</a></p></div>
+  </div>
+  <div class="copyright">© 2026 Mbari Mbayo School Website Concept. Unofficial demonstration, subject to school approval.</div>
+ </div>
+</footer>
+
+<script>
+const menu = document.getElementById('menu');
+const links = document.getElementById('navlinks');
+
+menu.addEventListener('click', () => {
+  links.classList.toggle('open');
+  menu.textContent = links.classList.contains('open') ? '✕' : '☰';
+});
+
+links.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    links.classList.remove('open');
+    menu.textContent = '☰';
+  });
+});
+
+document.getElementById('contactform').addEventListener('submit', event => {
+  event.preventDefault();
+  document.getElementById('formmessage').textContent =
+    'Thank you! This is a demo form. No message has been sent.';
+  event.target.reset();
+});
+</script>
+</body>
+</html>
